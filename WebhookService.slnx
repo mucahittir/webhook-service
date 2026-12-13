@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Webhooks.Api/Webhooks.Api.csproj" />
+    <Project Path="src/Webhooks.Core/Webhooks.Core.csproj" />
+    <Project Path="src/Webhooks.Worker/Webhooks.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Webhooks.Tests/Webhooks.Tests.csproj" />
+  </Folder>
+</Solution>

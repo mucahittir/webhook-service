@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Webhooks.Core\Webhooks.Core.csproj" />
+  </ItemGroup>
+
+</Project>
